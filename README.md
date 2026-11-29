@@ -1,8 +1,8 @@
-# 门店 AI 用工手册 · 决策 Skill
+# 门店 AI 用工手册 · 判断与研讨 Skill
 
 Agent skill generated from 《门店 AI 用工手册》 with [book-to-skill](https://github.com/virgiliojr94/book-to-skill).
 
-It is not a book summary. It turns the book's frameworks into a working decision flow: which store-AI use case to build first, when a chain should standardize beyond one store, which leads are worth pursuing, and what a store-AI proposal may promise.
+两个用途：用书中四条主张判断真实业务问题（先做哪个 AI 用例、何时该标准化、卖给谁、能承诺什么），以及把同一套材料用于管理层读书与讨论。
 
 ## Install
 
@@ -10,26 +10,39 @@ It is not a book summary. It turns the book's frameworks into a working decision
 npx skills add https://github.com/Qiu-Py/mendian-ai-yonggong --skill mendian-ai-yonggong
 ```
 
-## What it does
+## 使用示例
 
-- **行为型 skill**：常驻部分是身份、使用场景、动作化原则、固定执行流程、固定输出格式、反附和自检与禁止事项。
-- **深度层按需加载**：章节、术语表、可复用做法、速查表不占常驻预算，问到再读。
-- **可复制输出**：每次回答给到「问题本质 / 用到的书中方法 / 具体分析 / 可能的盲区 / 下一步建议 / 可复制模板」。
+```text
+我们只有两家店、准备开第三家，先上排班还是先上评价回复？
+用这个 skill 给管理层做五分钟导读。
+设计一个四十五分钟的门店 AI 读书会。
+我们只有一家店，想内部试用评价回复 AI，值不值得做？
+这个合作方案承诺客流提升 20%，帮我们检查风险。
+```
 
-## Files
+## 信息边界
 
-| File | Purpose |
+源文只有 55 个英文词、四条主张。Skill 中全程区分三类信息：
+
+- **原文** — 可直接追溯到四条主张。
+- **解释** — 帮助理解原文含义的说明。
+- **管理建议** — 用于具体企业的模板、动作与判断规则。
+
+所有会议方案、决策模板、排序三问、门店数门槛都属于管理建议，不冒充原书观点。
+
+## 引用政策
+
+本仓库不保存原书段落。`references/source-map.md` 只保留每条主张的关键短语，用途是核对转述是否忠实，不构成摘录或复制。完整原文请查阅你自己的书籍文件。
+
+## 文件
+
+| 文件 | 用途 |
 |---|---|
-| `SKILL.md` | 常驻：身份、场景、原则、流程、输出格式、五类提炼信息 |
-| `chapters/ch01-second-store-break.md` | 第二家店的质量断点 |
-| `chapters/ch02-rollout-order.md` | 先做哪个用例 |
-| `chapters/ch03-anti-patterns.md` | 承诺与客户两条线 |
-| `glossary.md` | 术语表 |
-| `patterns.md` | 5 个可复用做法 |
-| `cheatsheet.md` | 决策规则、决策树、阈值、失灵信号 |
-
-## Scope
-
-源文本仅 55 词、3 段，是流程跑通的骨架版；框架名是提炼标签，不是作者原话。涉及合同、报价时只给判断框架，不替代法务与经营决策。
-
-Content is synthesized summaries and named decision frameworks, not the book's text.
+| `SKILL.md` | 入口：定位、输出路由、判断流程、四条主张的应用边界 |
+| `references/source-map.md` | 关键短语、解释、管理建议逐条对照，含"不能推出的判断" |
+| `references/reading-session.md` | 15、30、45 分钟读书会方案与讨论题 |
+| `references/decision-templates.md` | 决策记录、试点评审、承诺检查 |
+| `chapters/` | 三章阅读卡：讨论题 + 可用动作 |
+| `patterns.md` | 五个可复用做法（管理建议层） |
+| `glossary.md` | 原文词语与解释性术语 |
+| `cheatsheet.md` | 一页速查：误读、决策树、承诺检验、失灵信号 |
